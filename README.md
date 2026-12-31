@@ -59,6 +59,7 @@ Browser sources, transparent chat skins, live alerts, and interactive overlays e
 - [jChat / ChatIS](https://github.com/sammwyy/awesome-twitch) — Open-source customizable browser source chat overlays supporting 7TV, BTTV, and FrankerFaceZ emotes.
 - [All-Chat Overlay](https://github.com/sammwyy/awesome-twitch) — Free open-source overlay merging Twitch chat with multi-platform channels into a single OBS browser source.
 - [chat.vote](https://chat.vote/) — Interactive browser utility for creating real-time chat polls, raffles, and viewer voting screens.
+- [SpinWheelSocial](https://spinwheelsocial.com/) – Browser-based 3D random wheel with a transparent OBS overlay, customizable entries, weighted selection, automatic winner elimination, and spin history.
 
 ### Stream Automation & Alerts
 
